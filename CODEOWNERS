@@ -1,8 +1,7 @@
-   # Core functionality - changes here should be rare!
-   /src/app.py                   @g13592210146-ui
-   /src/backend/database.py      @g13592210146-ui
-   /src/backend/routers/auth.py  @g13592210146-ui
+# Core functionality - changes here should be rare!
+/src/app.py                   @g13592210146-ui
+/src/backend/database.py      @g13592210146-ui
+/src/backend/routers/auth.py  @g13592210146-ui
 
-   # The frontend will need refactored soon to be more object oriented.
-   /src/static/   @g13592210146-ui
-   
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @g13592210146-ui
